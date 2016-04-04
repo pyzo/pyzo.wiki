@@ -4,7 +4,7 @@ For the translations we make use of Qt's translation system. To update a transla
 
 The translation texts contain double colons to separate the regular text from a more detailed text that will be shown in the tooltip, e.g. "open :: open a new file".
 
-If you want to add translations for a new language, send me an email or make an issue so that I can add the appropriate `.tr` file.
+If you want to add translations for a new language, send me an email or make an issue so that I can create the appropriate `.tr` file.
 
 There are also many text that are not yet translatable, you can also help by modifying the code such that these strings are passed through the `translate()` function.
 
