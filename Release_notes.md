@@ -1,5 +1,18 @@
 # Release notes
 
+### Version 4.1
+
+First announced release after merging the Pyzo and IEP projects.
+
+* Improved dialog that detects an interpreter and guides the user.
+* Detect interpreters relative to the Pyzo executable. This way Pyzo can be shipped along with a prebuild anaconda (#382).
+* Fixed bug that made Pyzo slow on new Linux kernel (#381).
+* New translations for Traditional Chinese.
+* Ability to start Jupyter notebook from shell and from file browser tool.
+* Clicking on a syntax error for code run as cell brings you to correct line.
+* Breakpoints work in cells and code an as selected lines.
+* Conda command no longer spams the shell with loads of messages.
+* Shell can deal with clearline using `\r`, e.g. used in conda commands.
 
 ### Version 4.0
 
@@ -8,6 +21,12 @@ We smashed the Pyzo and IEP projects together into a single project:
 * The name is Pyzo
 * The logo is the one from IEP
 * It is not longer a distribution, but a lightweight IDE (like IEP was) that helps the user install a (miniconda) environment.
+
+Other improvements:
+* Cells can be written as in Spyder: `# %% this is a cell`.
+* Autodetection of a GUI toolkit.
+* Minor tweaks here and there.
+
 
 
 ### Version 3.6 (18-02-2015)
