@@ -1,6 +1,21 @@
 # Release notes
 
-### Version 4.1
+### Version 4.2 (27-06-2016)
+
+No big refactoring, but a few improvements and fixes:
+
+* Much improved brace matching (skips strings, shows missing/wrong) (thanks to Yann Salmon)
+* Brace matching can be configured
+* `conda install` looks in `conda-forge` by default
+* Add `isatty()` to standard file streams to fix interop with pip (#400)
+* Fixed a breakpoint bug
+* Fixed TypeError on Fedora #393
+* Added freedesktop file (thanks to Ghis Vaillant)
+* Passed sys.argv to the QApplication, which helps Linux associate the program (thanks to Mark Harfouche)
+* Tornado event loop is now integrated by running Tornado's event loop for real. The downside is that events cannot be processed during debugging, but at least there are no weird delays now (Tornado was not meant to run the way we ran it).
+* Fix "open outside Pyzo" on Windows when a path has spaces in it.
+
+### Version 4.1  (04-04-2016)
 
 First announced release after merging the Pyzo and IEP projects.
 
