@@ -14,6 +14,7 @@ No big refactoring, but a few improvements and fixes:
 * Passed sys.argv to the QApplication, which helps Linux associate the program (thanks to Mark Harfouche)
 * Tornado event loop is now integrated by running Tornado's event loop for real. The downside is that events cannot be processed during debugging, but at least there are no weird delays now (Tornado was not meant to run the way we ran it).
 * Fix "open outside Pyzo" on Windows when a path has spaces in it.
+* Workspace can hide private variables
 
 ### Version 4.1  (04-04-2016)
 
