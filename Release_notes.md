@@ -1,5 +1,9 @@
 # Release notes
 
+### Version 4.3 (27-09-2016)
+
+*Writing it up now...*
+
 ### Version 4.2 (27-06-2016)
 
 No big refactoring, but a few improvements and fixes:
