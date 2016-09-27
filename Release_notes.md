@@ -2,7 +2,16 @@
 
 ### Version 4.3 (27-09-2016)
 
-*Writing it up now...*
+* Pyzo can now run on PyQt5 (in addition to PyQt4 and PySide)
+* Remove dependency on pyzolib
+* Reduced scrolling while stepping through the debugger (#417)
+* Updated translations
+* Fixed regression in call tip (#421)
+* The binaries for Linux have improved (fonts, load time, #423, #414)
+* Numeric items in workspace are correctly sorted (#428)
+* Improved Tornado integration
+* And more ...
+
 
 ### Version 4.2 (27-06-2016)
 
