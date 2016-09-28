@@ -1,5 +1,11 @@
 # Release notes
 
+### Version 4.3.1 (18-09-2016)
+
+* Fix in workspace variable introspection
+* Fix severe regression in PyQt4 GUI integration
+* Add PyQt5 GUI integration
+
 ### Version 4.3 (27-09-2016)
 
 * Pyzo can now run on PyQt5 (in addition to PyQt4 and PySide)
