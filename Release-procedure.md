@@ -2,6 +2,7 @@ Notes on how to do a release. Mostly for my own convenience.
 
 Quick release (no substantial changes). With no updates to any of the build machines:
 
+* Write release notes
 * Bump `__version__`.
 * `git tag vx.y.z`
 * `git push vx.y.z`
@@ -12,3 +13,4 @@ Quick release (no substantial changes). With no updates to any of the build mach
 * Upload artefacts to Github
 * `python setup.py register`
 * `python setup.py sdist upload`
+* Write release notes
