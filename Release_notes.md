@@ -1,6 +1,49 @@
 # Release notes
 
-### Version 4.3.1 (18-09-2016)
+### Version 4.4 (26-06-2017)
+
+This release represents a large amount of new features and improvements:
+
+Editor and shell:
+    
+* Tab titles also show part of the filename path if multiple files with the same name are present.
+* The command history is now shared between all shells, and saved between sessions.
+* Running selection will add to command history, also more options for command history tool.
+* The Autocompletion accept keys can now be configured via the menu.
+* The Autocompletion has more modes: automatic popup and popup only when pressing tab.
+* Ctrl+up/down now "scrolls" the editor.
+* Menu action (and shortcut Ctr+Shift+up/down) to move (selected) lines up/down (with help from Yehuda Davis).
+* Menu action (and shortcut) to duplicate lines.
+* Breakpoints can now be toggled with a menu action (and shortcut).
+* Breakpoints now move along when lines are inserted above it.
+* Fixed that Shift+Enter inserted a newline.
+* Menu action in editor context menu and editor tab menu to open the directory in the file browser.
+* Menu action in shell context menu to open current directory in file browser.
+* Menu action in shell context menu to change the current directory to match the file browser.
+* Fixes to shell help system (#422).
+* Add new `install xx`, `update xx` and `remove xx` commands as shortcuts for conda commands.
+
+Tools:
+
+* Fix file browser's data import wizard.
+* The file browser now logically sorts files and directories.
+* The file browser can now show hidden files (can be turned off by filtering with `!hidden`).
+* The `if __name__ == '__main__':` thingy is now shown in the source structure.
+* The source structure tool has back/forward buttons (i.e. you can click on a method and then jump back).
+* Methods and builtin functions are now also hidden in workspace when "hide function" filter is used.
+
+Other:
+
+* Added GUI integration support for PySide2 (by Rob Reilink).
+* Improved support for high resolution (retina) displays (by Seb Jachec).
+* Fixed the sometimes blurry icons.
+* Fix PDF printing and include line numbers.
+* Fix that keyboard shortcuts were not working on Linux with Qt5 (#470).
+* More text is now translatable (and more translations have been made, though not yet in all languages).
+* Fix that conda' errors messages were not shown.
+* And many more small tweaks and fixes ...
+
+### Version 4.3.1 (28-09-2016)
 
 * Fix in workspace variable introspection
 * Fix severe regression in PyQt4 GUI integration
