@@ -1,6 +1,6 @@
 # Release notes
 
-### Version 4.4 (26-06-2017)
+### Version 4.4 (29-06-2017)
 
 This release represents a large amount of new features and improvements:
 
