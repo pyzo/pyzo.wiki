@@ -1,5 +1,23 @@
 # Release notes
 
+### Version 4.4.1 (14-07-2017)
+
+Fixes:
+
+* Fix that code editor fonts are oblique on some OS X machines.
+* Restore broken introspection (for interactive help and calltips).
+* Calltips now also work for builtins.
+* Restore ability to run Python kernels as low as version 2.4.
+* More updates to translations.
+
+Small improvements:
+
+* Added config option to change directory when executing file (not as script).
+* Use `%run -i` to run script when ipython console is used (Diti24).
+* Added another shell context menu entry to change directory.
+* Added a config option to make the shell widget floatable.
+
+
 ### Version 4.4 (29-06-2017)
 
 This release represents a large amount of new features and improvements:
