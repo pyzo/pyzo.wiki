@@ -11,6 +11,7 @@ Quick release (no substantial changes). With no updates to any of the build mach
   * run `freezeScript.py`
   * wrap it up and place in shared folder
 * Upload artefacts to Github
+* Update links for Pyzo website
 * `python setup.py register`
 * `python setup.py sdist upload`
-* Update links for Pyzo website
+
