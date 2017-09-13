@@ -1,5 +1,13 @@
 # Release notes
 
+### Version 4.4.2 (13-09-2017)
+
+* Fix that running file as script would not work if the IPython flag was never turned on (#498)
+* Fix delete action in filer browser (#505) 
+* Nicer appearance and coloring of source structure content (thanks to WangYi)
+* more translations (e.g. for tool titles) (thanks to WangYi)
+
+
 ### Version 4.4.1 (14-07-2017)
 
 Fixes:
