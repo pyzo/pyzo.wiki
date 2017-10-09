@@ -1,5 +1,9 @@
 # Release notes
 
+### Version 4.4.3 (09-10-2017)
+
+* Fix to appdata format to fix building Pyzo on Freedesktop (#510).
+
 ### Version 4.4.2 (13-09-2017)
 
 * Fix that running file as script would not work if the IPython flag was never turned on (#498)
