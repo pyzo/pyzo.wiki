@@ -1,8 +1,21 @@
 # Release notes
 
+### Version 4.4.4 (??-02-2018)
+
+* Suppress errors for unfound files on startup (#520 by Federico Miorelli)
+* Don't try to open source file for e.g. ``open ('foo.txt')`` (#515 by Yann Salmon)
+* Allow files with spaces to run as script in IPython (#514 by Yehuda Davis)
+* Replace single/all/all files now available as combo box (includes #513 by Antoine Fourmy)
+* Allow for a site-wide config file (#512 by Yann Salmon)
+* Fix for when ipython checkbox is set but ipython is not available (#517) 
+* Support for event loop integration with asyncio
+* Add syntax highlighting for async and await keywords.
+
+
 ### Version 4.4.3 (09-10-2017)
 
 * Fix to appdata format to fix building Pyzo on Freedesktop (#510).
+
 
 ### Version 4.4.2 (13-09-2017)
 
