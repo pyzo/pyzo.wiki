@@ -1,8 +1,9 @@
 # Release notes
 
-### Version 4.5.0 (??-02-2018)
+### Version 4.5.0 (08-02-2018)
 
 * Add toggle case and printify in Edit menu (#518 by kelsa-pi).
+* Add syntax highlighting for builtins and `self` (#519 by kelsa-pi).
 * Suppress errors for unfound files on startup (#520 by Federico Miorelli).
 * Don't try to open source file for e.g. ``open ('foo.txt')`` (#515 by Yann Salmon).
 * Allow files with spaces to run as script in IPython (#514 by Yehuda Davis).
