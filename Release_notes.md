@@ -1,5 +1,9 @@
 # Release notes
 
+### Version 4.5.1 (14-02-2018)
+
+* Fixed a few bugs introduced in the previous release.
+
 ### Version 4.5.0 (08-02-2018)
 
 * Add toggle case and printify in Edit menu (#518 by kelsa-pi).
