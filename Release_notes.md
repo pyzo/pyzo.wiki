@@ -1,5 +1,17 @@
 # Release notes
 
+### Version 4.6.0 (06-08-2018)
+
+* Make Pyzo work with Python 3.7 (thanks @stonebig)
+* Fix the broken `xx?` command
+* Fix the broken `cd` command
+* Fix in history viewer autoscroll (thanks @ssoel)
+* New feature: autoclose brackets (thanks to @kelsa-pi)
+* New feature: autoclose quotes (thanks to @kelsa-pi)
+* Play nice with tools like `click` (see #542)
+* Make environment variable settings more resilient to whitespace
+* Improvements to asyncio integrated event loop
+
 ### Version 4.5.1 (14-02-2018)
 
 * Fixed a few bugs introduced in the previous release.
